@@ -10,7 +10,7 @@
 
 LegalEase is an intelligent, multilingual web application designed to help users understand complex legal documents. It uses a **RAG (Retrieval-Augmented Generation)** pipeline to extract text via OCR, index it into a vector store, and then retrieve only the most relevant sections for AI-powered summarization, translation, Q&A, and risk analysis — all in the user's chosen language.
 
-## Try it here: *(Live demo coming soon — deployment in progress)*
+## Try it here: https://legalease-ai-v2.streamlit.app/
 
 ---
 
