@@ -1,0 +1,15 @@
+streamlit
+Pillow
+pytesseract
+pdf2image
+groq
+python-dotenv
+langdetect
+pdfplumber
+chromadb
+sentence-transformers
+langchain
+langchain-community
+langchain-chroma
+langchain-core
+langgraph
