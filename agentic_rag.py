@@ -38,8 +38,8 @@ from langgraph.graph import StateGraph, END
 
 from rag_module import get_retriever
 
-GRADER_MODEL = "llama-3.1-8b-instant"
-GENERATOR_MODEL = "llama-3.1-8b-instant"
+GRADER_MODEL = "openai/gpt-oss-20b"
+GENERATOR_MODEL = "openai/gpt-oss-20b"
 
 MAX_QUERY_RETRIES = 1
 MAX_ANSWER_RETRIES = 1

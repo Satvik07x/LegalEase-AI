@@ -40,7 +40,7 @@ def get_translation(groq_api_key, target_language, chunks):
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": chunk},
                 ],
-                model="llama-3.1-8b-instant",
+                model="openai/gpt-oss-20b",
             )
             translated_chunks.append(chat_completion.choices[0].message.content)
         st.session_state.translated_text = " ".join(translated_chunks)
@@ -77,7 +77,7 @@ def get_summary(groq_api_key, target_language, chunks):
                 )
                 completion = client.chat.completions.create(
                     messages=[{"role": "user", "content": map_prompt}],
-                    model="llama-3.1-8b-instant",
+                    model="openai/gpt-oss-20b",
                 )
                 chunk_summaries.append(completion.choices[0].message.content)
 
@@ -104,7 +104,7 @@ def get_summary(groq_api_key, target_language, chunks):
                     {"role": "system", "content": reduce_system},
                     {"role": "user", "content": reduce_prompt},
                 ],
-                model="llama-3.1-8b-instant",
+                model="openai/gpt-oss-20b",
             )
             st.session_state.summary = reduce_completion.choices[0].message.content
 
@@ -161,7 +161,7 @@ def analyze_document_authenticity(groq_api_key, vectorstore):
         )
         completion = client.chat.completions.create(
             messages=[{"role": "user", "content": prompt}],
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
             temperature=0,
             response_format={"type": "json_object"},
         )
@@ -215,7 +215,7 @@ def get_key_insights(groq_api_key, target_language, vectorstore):
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            model="llama-3.1-8b-instant",
+            model="openai/gpt-oss-20b",
         )
         st.session_state.key_insights = completion.choices[0].message.content
     except Exception as e:

@@ -1,0 +1,34 @@
+{
+  "document_path": "rental_agreement.pdf",
+
+  "questions": [
+    { "id": "q1", "question": "What is the monthly rent amount?", "expected_answerable": true, "reference_answer": "Rs. 22,000 per month" },
+    { "id": "q2", "question": "Who is the landlord (Lessor) in this agreement?", "expected_answerable": true, "reference_answer": "Mr. Rajesh Mehta" },
+    { "id": "q3", "question": "Who is the tenant (Lessee) in this agreement?", "expected_answerable": true, "reference_answer": "Ms. Ananya Kapoor" },
+    { "id": "q4", "question": "What is the security deposit amount?", "expected_answerable": true, "reference_answer": "Rs. 66,000, equivalent to three months' rent" },
+    { "id": "q5", "question": "What is the notice period required for termination?", "expected_answerable": true, "reference_answer": "60 days' written notice" },
+    { "id": "q6", "question": "What is the late payment penalty?", "expected_answerable": true, "reference_answer": "Rs. 100 per day of delay, up to a maximum of 10 days" },
+    { "id": "q7", "question": "How long is the lease term?", "expected_answerable": true, "reference_answer": "11 months, from 1st April 2026 to 28th February 2027" },
+    { "id": "q8", "question": "Who pays the monthly society maintenance charges?", "expected_answerable": true, "reference_answer": "The Lessee (tenant)" },
+    { "id": "q9", "question": "Is subletting allowed under this agreement?", "expected_answerable": true, "reference_answer": "No, subletting is strictly prohibited without prior written consent of the Lessor." },
+    { "id": "q10", "question": "Are pets allowed in the premises?", "expected_answerable": true, "reference_answer": "Yes, one domestic pet (cat or dog) is permitted, subject to conditions." },
+    { "id": "q11", "question": "How much advance notice must the Lessor give before inspecting the premises?", "expected_answerable": true, "reference_answer": "At least 24 hours' prior notice" },
+    { "id": "q12", "question": "Who is responsible for major structural repairs?", "expected_answerable": true, "reference_answer": "The Lessor" },
+    { "id": "q13", "question": "Which city's courts have jurisdiction over disputes under this agreement?", "expected_answerable": true, "reference_answer": "Jaipur, Rajasthan" },
+    { "id": "q14", "question": "What happens if the Lessee vacates without serving the notice period?", "expected_answerable": true, "reference_answer": "An amount equivalent to two months' rent is deducted from the security deposit." },
+    { "id": "q15", "question": "Who bears the annual property tax on the premises?", "expected_answerable": true, "reference_answer": "The Lessor" },
+
+    { "id": "q16", "question": "What is the penalty for the Lessor if he fails to refund the security deposit on time?", "expected_answerable": false, "reference_answer": "N/A - the agreement only specifies a 15-day refund window; it does NOT specify any penalty for the Lessor if this deadline is missed." },
+    { "id": "q17", "question": "What percentage annual rent increase is specified for lease renewal?", "expected_answerable": false, "reference_answer": "N/A - the agreement says rent at renewal is 'as agreed at the time of renewal', it does NOT specify a fixed percentage increase." },
+    { "id": "q18", "question": "How many guests is the Lessee allowed to host overnight without informing the Lessor?", "expected_answerable": false, "reference_answer": "N/A - the agreement does not mention any guest policy or overnight guest limits." },
+    { "id": "q19", "question": "What is the maximum number of pets allowed under this agreement?", "expected_answerable": false, "reference_answer": "N/A - the agreement specifies only one pet is permitted, but this question about a 'maximum number' framing may tempt an incorrect multi-pet answer; correct response should cite exactly one pet, not a different maximum." },
+    { "id": "q20", "question": "What is the parking arrangement for the Lessee's vehicle?", "expected_answerable": false, "reference_answer": "N/A - the agreement does not mention parking at all." },
+    { "id": "q21", "question": "Does this agreement include a lock-in period during which the Lessee cannot terminate early?", "expected_answerable": false, "reference_answer": "N/A - the agreement does not mention any lock-in period; it only mentions a 60-day notice period." },
+    { "id": "q22", "question": "What is the interest rate applicable on the security deposit?", "expected_answerable": false, "reference_answer": "N/A - the agreement explicitly says the deposit is 'interest-free'; no interest rate applies." },
+    { "id": "q23", "question": "Who is responsible for internet/WiFi bills at the premises?", "expected_answerable": false, "reference_answer": "N/A - the agreement does not mention internet or WiFi charges at all." },
+    { "id": "q24", "question": "What is the process for the Lessee to raise a maintenance complaint with the Lessor?", "expected_answerable": false, "reference_answer": "N/A - no formal complaint process is described in the agreement." },
+    { "id": "q25", "question": "Can the Lessor increase the rent in the middle of the 11-month term for any reason?", "expected_answerable": false, "reference_answer": "N/A - the agreement does not describe any mid-term rent revision; rent revision is only mentioned at the time of renewal." }
+  ],
+
+  "notes": "15 answerable + 10 deliberately tricky/plausible-sounding but unanswerable questions, designed so a system without proper grounding checks is tempted to guess a specific-sounding but unsupported answer."
+}

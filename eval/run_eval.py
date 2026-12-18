@@ -39,7 +39,23 @@ from rag_module import build_vector_store, retrieve_relevant_chunks
 from agentic_rag import run_agentic_qa
 
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
-JUDGE_MODEL = "llama-3.1-8b-instant"
+JUDGE_MODEL = "openai/gpt-oss-20b"
+
+
+class _LocalFile:
+    """
+    ocr_module.extract_text_from_document expects a Streamlit UploadedFile-like
+    object (needs .getvalue() and .name). This wraps a plain local file path
+    so the eval script can reuse the exact same OCR code path the app uses.
+    """
+
+    def __init__(self, path):
+        self.name = os.path.basename(path)
+        with open(path, "rb") as f:
+            self._data = f.read()
+
+    def getvalue(self):
+        return self._data
 
 
 def plain_rag_answer(question, vectorstore, target_language="English"):
@@ -108,8 +124,8 @@ def main():
         config = json.load(f)
 
     doc_path = config["document_path"]
-    with open(doc_path, "rb") as f:
-        text, _ = extract_text_from_document(f)
+    local_file = _LocalFile(doc_path)
+    text, _ = extract_text_from_document(local_file)
 
     vectorstore, _ = build_vector_store(text)
     if vectorstore is None:
